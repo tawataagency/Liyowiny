@@ -1,0 +1,8 @@
+{
+  "name": "لیو وینی",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لیو وینی— فروش آنلاین انواع لنزهای کره‌ای، مژه‌های انیمه‌ای و محصولات آرایشی و زیبایی چشم",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

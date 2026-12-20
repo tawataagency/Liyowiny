@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg-olive" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f7faf5"/>
+      <stop offset="100%" stop-color="#e3ece0"/>
+    </radialGradient>
+    <radialGradient id="iris-olive" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1f2d1b" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#1f2d1b" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#a8be7b" stop-opacity="0.78"/>
+      <stop offset="76%" stop-color="#5c7442" stop-opacity="0.92"/>
+      <stop offset="93%" stop-color="#304120" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1d2812" stop-opacity="0.35"/>
+    </radialGradient>
+    <filter id="shadow-olive" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#304120" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bg-olive)"/>
+  <!-- Glass Vials Background -->
+  <g filter="url(#shadow-olive)">
+    <rect x="122" y="102" width="58" height="122" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#d2decb" stroke-width="2"/>
+    <rect x="132" y="88" width="38" height="18" rx="6" fill="#d9e0d6" stroke="#c0ccb9" stroke-width="1.5"/>
+    <rect x="130" y="142" width="42" height="72" rx="12" fill="#e8f0e4"/>
+    <rect x="220" y="102" width="58" height="122" rx="18" fill="#ffffff" fill-opacity="0.88" stroke="#d2decb" stroke-width="2"/>
+    <rect x="230" y="88" width="38" height="18" rx="6" fill="#d9e0d6" stroke="#c0ccb9" stroke-width="1.5"/>
+    <rect x="228" y="142" width="42" height="72" rx="12" fill="#e8f0e4"/>
+  </g>
+  <!-- Foreground Olive Lenses -->
+  <g transform="translate(152 268)" filter="url(#shadow-olive)">
+    <circle r="44" fill="#ffffff"/>
+    <circle r="40" fill="url(#iris-olive)"/>
+    <path d="M-22 -14 A 28 28 0 0 1 6 -27" stroke="#fff" stroke-width="2.8" stroke-linecap="round" opacity="0.78"/>
+    <circle cx="12" cy="-10" r="3.5" fill="#fff" opacity="0.8"/>
+  </g>
+  <g transform="translate(248 268)" filter="url(#shadow-olive)">
+    <circle r="44" fill="#ffffff"/>
+    <circle r="40" fill="url(#iris-olive)"/>
+    <path d="M-22 -14 A 28 28 0 0 1 6 -27" stroke="#fff" stroke-width="2.8" stroke-linecap="round" opacity="0.78"/>
+    <circle cx="12" cy="-10" r="3.5" fill="#fff" opacity="0.8"/>
+  </g>
+  <circle cx="96" cy="148" r="4" fill="#5c7442" opacity="0.35"/>
+  <path d="M306 154 L309 162 L317 165 L309 168 L306 176 L303 168 L295 165 L303 162 Z" fill="#c8326d" opacity="0.38"/>
+</svg>
